@@ -21,12 +21,14 @@ class Player {
     var groundPound: Bool
     var sliding: Bool
     var crouch: Bool
+    var image: String
     // Init
-    init(health: Int, ability: Bool, groundPound: Bool, sliding: Bool, crouch: Bool) {
+    init(health: Int, ability: Bool, groundPound: Bool, sliding: Bool, crouch: Bool, image: String) {
         self.health = health
         self.ability = ability
         self.groundPound = groundPound
         self.sliding = sliding
         self.crouch = crouch
+        self.image = image
     }
 }
